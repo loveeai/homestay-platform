@@ -1,0 +1,23 @@
+# build output
+/target/
+*.class
+
+# IDE
+/.idea/
+*.iml
+/.vscode/
+/.settings/
+.classpath
+.project
+
+# dependencies / logs
+node_modules/
+*.log
+logs/
+
+# source maps
+*.map
+
+# OS
+.DS_Store
+Thumbs.db
